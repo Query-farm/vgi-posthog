@@ -1,6 +1,6 @@
 [project]
 name = "vgi-posthog-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "PostHog (Cloud US/EU and self-hosted) as SQL in DuckDB: HogQL, events, persons, sessions, flags and more (a Query.Farm VGI worker)."
 readme = "README.md"
 license = "0BSD"
